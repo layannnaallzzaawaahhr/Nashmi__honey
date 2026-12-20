@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="عسل نشمي الطبيعي من زهور جبال الأردن وشوكة المرار، ومنتج العكبر.">
+<title>Nashmi Honey</title>
+<link rel="icon" type="image/png" href="images/nashmi-logo.png">
+<style>
+:root{--green:#111111;--green2:#242424;--gold:#d8ad45;--cream:#faf9f5;--ink:#222;--muted:#777}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.85}
+header{height:auto;min-height:82px;background:#080808;display:flex;align-items:center;justify-content:space-between;padding:12px 7%;gap:20px;position:sticky;top:0;z-index:10;box-shadow:0 4px 18px #0002}
+.brand{display:flex;align-items:center;gap:12px;color:var(--gold);font-weight:bold;font-size:22px}
+.brand img{width:66px;height:58px;object-fit:contain}
+nav{display:flex;gap:24px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{min-height:570px;display:flex;align-items:center;padding:70px 9%;color:white;background:#000}
+.hero-copy{max-width:610px}
+.eyebrow{color:#f1d28c;letter-spacing:2px;font-size:14px}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.25;color:#f0cc78;margin:10px 0 18px}
+.hero p{font-size:19px;max-width:550px;margin-bottom:28px}
+.btn{border:0;display:inline-block;background:var(--gold);color:#111;padding:12px 27px;border-radius:30px;text-decoration:none;font-weight:bold;cursor:pointer;font-family:inherit;font-size:15px;transition:.2s}
+.btn:hover{background:#f1d58f;transform:translateY(-2px)}
+section{padding:78px 9%}
+.section-head{text-align:center;margin:0 auto 38px}
+.section-head h2{font-size:clamp(27px,4vw,38px);color:#111;margin-bottom:5px}
+.section-head p{color:var(--muted)}
+.about{max-width:850px;text-align:center;margin:auto;font-size:17px}
+.about p+p{margin-top:13px}
+.products{background:#f1f0eb}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:950px;margin:auto}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px #342c1712}
+.product-photo{height:360px;background:#e8e2d4;display:flex;align-items:center;justify-content:center;padding:15px}
+.product-photo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 8px 12px #00000012)}
+.card-content{padding:24px}
+.card h3{font-size:24px;color:#111;margin-bottom:7px}
+.card p{color:#666;margin-bottom:17px}
+.sizes{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0 20px}
+.purchase-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:13px 0 20px}
+.variant-select{font:inherit;background:#fff;border:1px solid #d8ad45;border-radius:10px;padding:11px 14px;min-width:145px;color:#222;cursor:pointer}
+.live-price{background:#f5f0e2;border:1px solid #e4d5b3;border-radius:10px;padding:8px 14px;color:#333}
+.live-price strong{color:#9a711d;font-size:18px}
+.sizes span{background:#f3eddd;border:1px solid #e4d5b3;border-radius:20px;padding:5px 13px;font-size:13px}
+.story{background:#080808;color:white;text-align:center}
+.story h2{color:#edc66e;font-size:32px;margin-bottom:12px}
+.story p{max-width:760px;margin:auto}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:auto}
+.feature{background:white;border:1px solid #eee8d9;border-radius:15px;padding:24px;text-align:center}
+.feature .emoji{font-size:32px}
+.feature h3{color:#111;margin:8px 0}
+.feature p{color:#6e6b60;font-size:14px}
+.note{max-width:900px;margin:25px auto 0;text-align:center;font-size:12px;color:#777}
+.reviews{background:#f0eee8}
+.review-wrap{max-width:760px;margin:auto;background:#fff;border:1px solid #e6dfcf;border-radius:18px;padding:28px;box-shadow:0 8px 28px #0000000a}
+.review-wrap label{display:block;text-align:right;font-weight:bold;color:#333;margin:10px 0 6px}
+.review-wrap input,.review-wrap textarea{width:100%;font:inherit;border:1px solid #d8d3c6;border-radius:10px;padding:12px;background:#fff}
+.review-wrap textarea{min-height:115px;resize:vertical}
+.review-wrap button{margin-top:15px}
+.review-list{margin-top:22px;display:grid;gap:10px}
+.review-item{background:#faf8f1;border-right:3px solid #d8ad45;padding:12px 15px;border-radius:8px;text-align:right}
+.review-item b{color:#8b671c}
+.review-status{font-size:13px;color:#666;margin-top:8px}
+.contact{text-align:center}
+.contact p{color:var(--muted);margin:8px 0 22px}
+footer{background:#050505;color:#eee;text-align:center;padding:25px}
+footer strong{color:var(--gold)}
+.modal-backdrop{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:20px;z-index:30}
+.modal-backdrop.show{display:flex}
+.modal{background:#fffdf7;border-radius:18px;padding:28px;width:min(420px,100%);text-align:center;box-shadow:0 20px 70px #0004}
+.modal h3{color:#111;font-size:24px;margin-bottom:5px}
+.modal p{color:var(--muted);margin-bottom:20px}
+.modal-actions{display:grid;gap:11px}
+.modal-actions a{display:block;text-decoration:none;padding:12px;border-radius:25px;font-weight:bold}
+.whatsapp{background:#238b54;color:white}
+.call{background:#eee8d9;color:#2d3c2e}
+.instagram{background:#8c5277;color:white}
+.close{margin-top:16px;background:none;border:0;color:#666;font:inherit;cursor:pointer}
+@media(max-width:700px){header{position:static;flex-direction:column}nav{justify-content:center;gap:12px}.hero{min-height:470px;padding:55px 7%}.hero p{font-size:16px}section{padding:58px 6%}.cards{grid-template-columns:1fr}.product-photo{height:290px}.features{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home" aria-label="نشمي - الصفحة الرئيسية"><img src="images/nashmi-logo.png" alt="شعار نشمي"><span>NASHMI HONEY</span></a>
+  <nav>
+    <a href="#home">الرئيسية</a><a href="#story">قصتنا</a><a href="#products">منتجاتنا</a><a href="#benefits">عن منتجات النحل</a><a href="#reviews">آراء العملاء</a><a href="#contact">تواصل واطلب</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow">100% PURE · JORDANIAN NATURE</div>
+    <h1>نشمي… من خيرات الأردن</h1>
+    <p>عسل طبيعي من زهور جبال الأردن وشوكة المرار، ومنتجات نعتز بأنها مستوحاة من عمل النحل وروعة الطبيعة.</p>
+    <a class="btn" href="#products">اكتشف منتجاتنا</a>
+  </div>
+</section>
+
+<section id="story">
+  <div class="section-head"><h2 style="color:#edc66e">حكايتنا من جبال الأردن</h2><p style="color:#e4e0d3">أصالة الطبيعة في كل عبوة</p></div>
+  <div class="about">
+    <p>في <b>Nashmi Honey</b> نعتز بالعسل الطبيعي الذي يأتي من رحيق الزهور البرية في جبال الأردن، ومنها شوكة المرار.</p>
+    <p>نترك للنحل حرية التنقل بين أزهار الطبيعة، ليكون لكل موسم ومصدر رحيق طابعه ونكهته المميزة. ومن الطبيعة نقدم لكم عسل نشمي ومنتج العكبر.</p>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="section-head"><h2>منتجات نشمي</h2><p>منتجان من عالم النحل، بتفاصيل طبيعية</p></div>
+  <div class="cards">
+    <article class="card">
+      <div class="product-photo"><img src="images/honey-jar.jpg" alt="عبوة عسل نشمي الطبيعي"></div>
+      <div class="card-content">
+        <h3>عسل نشمي الطبيعي</h3>
+        <p>عسل من رحيق زهور جبال الأردن، ومنها شوكة المرار. نكهة طبيعية وهوية أردنية أصيلة.</p>
+        <b>اختاري الحجم:</b>
+        <div class="purchase-row">
+          <select class="variant-select" id="honeySize" aria-label="اختاري حجم العسل">
+            <option value="نصف كيلو (500 غ)" data-price="13">نصف كيلو</option>
+            <option value="كيلو (1000 غ)" data-price="25">كيلو</option>
+          </select>
+          <div class="live-price">السعر: <strong id="honeyPrice">13 JD</strong></div>
+        </div>
+        <button class="btn order-btn" id="honeyOrder" data-product="عسل نشمي الطبيعي">اطلب العسل</button>
+      </div>
+    </article>
+    <article class="card">
+      <div class="product-photo"><img src="images/propolis-dropper.jpg" alt="عبوة منتج العكبر من نشمي"></div>
+      <div class="card-content">
+        <h3>العكبر | Propolis</h3>
+        <p>العكبر مادة راتنجية يجمعها النحل من مصادر نباتية، ويستخدمها داخل الخلية. يحتوي على مركبات نباتية طبيعية، منها الفلافونويدات.</p>
+        <p>يختلف تركيب العكبر بحسب مصدره النباتي، وقد يسبب حساسية لدى بعض الأشخاص.</p>
+        <b>اختاري الحجم:</b>
+        <div class="purchase-row">
+          <select class="variant-select" id="propolisSize" aria-label="اختاري حجم العكبر">
+            <option value="10 مل" data-price="5">10 مل</option>
+            <option value="20 مل" data-price="9">20 مل</option>
+            <option value="30 مل" data-price="13">30 مل</option>
+          </select>
+          <div class="live-price">السعر: <strong id="propolisPrice">5 JD</strong></div>
+        </div>
+        <button class="btn order-btn" id="propolisOrder" data-product="العكبر من نشمي">اطلب العكبر</button>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="benefits">
+  <div class="section-head"><h2>من خيرات الطبيعة</h2><p>معلومات بسيطة عن العسل والعكبر</p></div>
+  <div class="features">
+    <div class="feature"><div class="emoji">🍯</div><h3>العسل مصدر للطاقة</h3><p>يحتوي العسل على سكريات طبيعية تمد الجسم بالطاقة، ويمكن الاستمتاع به كجزء من الغذاء.</p></div>
+    <div class="feature"><div class="emoji">🌼</div><h3>تنوع الزهور</h3><p>تؤثر النباتات ومصادر الرحيق في طعم العسل ورائحته ولونه.</p></div>
+    <div class="feature"><div class="emoji">🐝</div><h3>العكبر</h3><p>يجمعه النحل من مصادر نباتية ويستخدمه داخل الخلية، ويحتوي على مركبات نباتية متنوعة.</p></div>
+  </div>
+  <p class="note">المعلومات الواردة للتعريف بالمنتجات وليست بديلاً عن الاستشارة الطبية، ولا يُقصد بها تشخيص الأمراض أو علاجها. لا يُعطى العسل للأطفال دون عمر سنة.</p>
+</section>
+
+
+<section class="reviews" id="reviews">
+  <div class="section-head"><h2>شاركنا تجربتك</h2><p>رأيك يهمنا ويساعدنا نطوّر تجربة نشمي</p></div>
+  <div class="review-wrap">
+    <form id="reviewForm">
+      <label for="reviewName">اسمك (اختياري)</label>
+      <input id="reviewName" maxlength="45" placeholder="اكتب اسمك أو اتركه فارغاً">
+      <label for="reviewText">كيف كانت تجربتك مع عسل نشمي؟</label>
+      <textarea id="reviewText" maxlength="500" required placeholder="اكتب رأيك وتجربتك هنا..."></textarea>
+      <button class="btn" type="submit">إرسال الرأي</button>
+      <p class="review-status" id="reviewStatus">يمكنك كتابة رأيك وعرضه على هذا الجهاز.</p>
+    </form>
+    <div class="review-list" id="reviewList"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-head"><h2>اطلب عسل نشمي</h2><p>يسعدنا استقبال طلباتكم واستفساراتكم</p></div>
+  <button class="btn order-btn" data-product="منتجات نشمي">اطلب الآن</button>
+</section>
+</main>
+
+<footer><strong>NASHMI HONEY</strong><p>100% PURE · Jordanian Roots</p><small>© 2026 Nashmi Honey. جميع الحقوق محفوظة.</small></footer>
+
+<div class="modal-backdrop" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">كيف تحب تطلب؟</h3>
+    <p id="modalText">اختار طريقة التواصل المناسبة</p>
+    <div class="modal-actions">
+      <a class="whatsapp" id="whatsappLink" href="https://wa.me/962775188462" target="_blank" rel="noopener">اطلب عبر واتساب</a>
+      <a class="call" href="tel:+962775188462">اتصال هاتفي · 0775188462</a>
+      <a class="instagram" href="https://www.instagram.com/nashmi_honey/" target="_blank" rel="noopener">اطلب عبر إنستغرام</a>
+    </div>
+    <button class="close" id="closeModal">إغلاق</button>
+  </div>
+</div>
+
+<script>
+const modal = document.getElementById('orderModal');
+const wa = document.getElementById('whatsappLink');
+const modalText = document.getElementById('modalText');
+document.querySelectorAll('.order-btn').forEach(button => {
+  button.addEventListener('click', () => {
+    const product = button.dataset.product || 'منتجات نشمي';
+    modalText.textContent = 'طلبك: ' + product + ' — اختار طريقة التواصل المناسبة.';
+    wa.href = 'https://wa.me/962775188462?text=' + encodeURIComponent('مرحباً، أرغب بالطلب من نشمي: ' + product);
+    modal.classList.add('show');
+  });
+});
+document.getElementById('closeModal').addEventListener('click', () => modal.classList.remove('show'));
+modal.addEventListener('click', event => { if(event.target === modal) modal.classList.remove('show'); });
+document.addEventListener('keydown', event => { if(event.key === 'Escape') modal.classList.remove('show'); });
+
+const honeySize = document.getElementById('honeySize');
+const propolisSize = document.getElementById('propolisSize');
+honeySize.addEventListener('change', () => {
+  document.getElementById('honeyPrice').textContent = honeySize.selectedOptions[0].dataset.price + ' JD';
+});
+propolisSize.addEventListener('change', () => {
+  document.getElementById('propolisPrice').textContent = propolisSize.selectedOptions[0].dataset.price + ' JD';
+});
+document.getElementById('honeyOrder').addEventListener('click', () => {
+  document.getElementById('honeyOrder').dataset.product =
+    'عسل نشمي - ' + honeySize.value + ' - ' + honeySize.selectedOptions[0].dataset.price + ' JD';
+});
+document.getElementById('propolisOrder').addEventListener('click', () => {
+  document.getElementById('propolisOrder').dataset.product =
+    'عكبر نشمي - ' + propolisSize.value + ' - ' + propolisSize.selectedOptions[0].dataset.price + ' JD';
+});
+
+const reviewForm = document.getElementById('reviewForm');
+const reviewList = document.getElementById('reviewList');
+const reviewStatus = document.getElementById('reviewStatus');
+function showReviews() {
+  reviewList.innerHTML = '';
+  const saved = JSON.parse(localStorage.getItem('nashmiReviews') || '[]');
+  saved.forEach(review => {
+    const item = document.createElement('div');
+    item.className = 'review-item';
+    const name = document.createElement('b');
+    name.textContent = review.name || 'زائر نشمي';
+    const content = document.createElement('p');
+    content.textContent = review.text;
+    item.append(name, content);
+    reviewList.appendChild(item);
+  });
+}
+reviewForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const name = document.getElementById('reviewName').value.trim();
+  const review = document.getElementById('reviewText').value.trim();
+  if (!review) return;
+  const saved = JSON.parse(localStorage.getItem('nashmiReviews') || '[]');
+  saved.unshift({name, text: review});
+  localStorage.setItem('nashmiReviews', JSON.stringify(saved.slice(0, 30)));
+  reviewForm.reset();
+  reviewStatus.textContent = 'شكراً لمشاركة رأيك! ظهر رأيك على هذا الجهاز.';
+  showReviews();
+});
+showReviews();
+
+</script>
+</body>
+</html>
